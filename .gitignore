@@ -1,0 +1,5 @@
+/src-tauri/target
+/dist
+*.log
+*.lnk.bak
+state.json

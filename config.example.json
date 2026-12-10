@@ -1,0 +1,19 @@
+{
+  "greeting": "Welcome Anestis",
+  "antigravity_exe": "",
+  "extra_args": [
+    "--remote-debugging-port=0"
+  ],
+  "speed": 1.0,
+  "min_logo_hold_ms": 380,
+  "ready_timeout_ms": 15000,
+  "cooldown_minutes": 0,
+  "only_first_launch_of_day": false,
+  "skip_if_already_running": true,
+  "allow_esc_skip": true,
+  "enable_debug_log": true,
+  "wait_for_obsidian_prism": true,
+  "obsidian_prism_log_path": "",
+  "post_prism_settle_ms": 550,
+  "corner_radius": 8
+}
